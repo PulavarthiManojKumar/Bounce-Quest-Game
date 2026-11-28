@@ -1,0 +1,8 @@
+{
+  "name": "Bounce Quest",
+  "description": "A vibrant 2D HTML5 Canvas platformer starring a glossy red bouncing ball across Green Hills, Sunset Desert, and Neon Night Sky.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
